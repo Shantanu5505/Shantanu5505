@@ -1,6 +1,3 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shantanu5505/assetss/main/campfire-under-stars-1920x1080.png" width="100%">
+  <img src="https://raw.githubusercontent.com/Shantanu5505/assetss/main/campfire-under-stars-1920x1080%20(1).gif" width="100%" alt="GitHub Banner">
 </p>
-
-<h1 align="center">Hi 👋, I'm Shantanu Dhatrak</h1>
-<h3 align="center">AI & Data Science Engineer</h3>
